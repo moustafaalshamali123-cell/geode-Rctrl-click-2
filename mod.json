@@ -1,0 +1,11 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091"
+    },
+    "id": "yourname.rctrl-jump",
+    "name": "Right Ctrl Jump",
+    "version": "v1.0.0",
+    "developer": "yourname",
+    "description": "Makes Right Ctrl jump."
+}
